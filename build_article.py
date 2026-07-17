@@ -475,6 +475,15 @@ doc.add_paragraph(
     "Future work will focus on integrating this pipeline into a web-based clinical dashboard and validating its transportability and performance across diverse, multicenter cohorts."
 )
 
+# --- DATA AVAILABILITY ---
+add_heading_1("Data and Code Availability Statement")
+doc.add_paragraph(
+    "The raw clinical datasets analyzed during the current study are not publicly available due to patient confidentiality restrictions. "
+    "However, the complete and optimized Python source code implementing the feature engineering, leak-free machine learning pipelines, "
+    "cross-validation metrics comparisons, figure generation, and SHAP interpretability analysis is publicly available "
+    "in the GitHub repository: https://github.com/robertcnavarro/lupus-nephritis-ml."
+)
+
 # --- REFERENCES ---
 add_heading_1("References")
 refs = [
