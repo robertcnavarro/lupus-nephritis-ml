@@ -1,0 +1,15 @@
+# Ignore clinical data files containing patient records
+*.xlsx
+*.tsv
+*.csv
+
+# Ignore large PDFs and document lock files
+*.pdf
+.~lock.*
+
+# Ignore temporary Jupyter/Python files
+.ipynb_checkpoints/
+__pycache__/
+.env
+.agents
+*.pyc
